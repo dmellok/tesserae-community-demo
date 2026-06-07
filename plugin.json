@@ -1,11 +1,18 @@
 {
   "tesserae_compat": "1.x",
   "name": "Community Demo",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "kind": "widget",
   "description": "A minimal hello-world widget from the community catalog. Renders a greeting + current time. Primarily a sanity check that proves the marketplace install pipeline works end-to-end.",
   "icon": "ph-storefront",
-  "supports": { "sizes": ["xs", "sm", "md", "lg"] },
+  "supports": {
+    "sizes": [
+      "xs",
+      "sm",
+      "md",
+      "lg"
+    ]
+  },
   "cell_options": [
     {
       "name": "greeting",
@@ -20,5 +27,9 @@
       "default": true
     }
   ],
-  "render": { "dither": "none", "needs_network": false }
+  "render": {
+    "dither": "none",
+    "needs_network": false
+  },
+  "requires": []
 }
